@@ -18,7 +18,7 @@ kpi_banner = vm.Container(
     id="kpi-banner",
     title="",
     components=[
-        # Note: For some KPIs the icon/sign go in opposite directions as an increase e.g. in complaints is negative
+        # Note: For some KPIs the icon/sign goes in opposite directions as an increase e.g. in complaints is negative
         KPI(
             title="Total Complaints",
             value="75.513",
