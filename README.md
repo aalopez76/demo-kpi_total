@@ -5,7 +5,7 @@ colorFrom: blue
 colorTo: blue
 sdk: docker
 pinned: false
-license: mit
+license: apache-2.0
 short_description: Example of a Key Performance Indicator (KPI) dashboard
 ---
 
