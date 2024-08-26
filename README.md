@@ -9,7 +9,7 @@ license: apache-2.0
 short_description: Example of a Key Performance Indicator (KPI) dashboard
 ---
 
-# KPI dashboard
+# KPI Dashboard
 
 This dashboard provides an example of a Key Performance Indicator (KPI) dashboard, designed to help users get started
 and extend further. It uses fictional budget data to demonstrate the capabilities of Vizro using real world applications.
@@ -41,7 +41,7 @@ provides high-quality fake data for creating realistic dashboard examples for re
 
 ### 🖥️ App demo
 
-<img src="./kpi-dashboard.gif" alt="Gif to KPI dashboard" width="600">
+<img src="./images/kpi-dashboard.gif" alt="Gif to KPI dashboard" width="600">
 
 ---
 
