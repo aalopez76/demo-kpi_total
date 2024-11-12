@@ -38,3 +38,22 @@
 #kpi-reverse-coloring .card-kpi:has(.color-neg) {
   border-left: 4px solid var(--bs-blue);
 }
+
+.anchor-container {
+  background: #060a17;
+  bottom: 0;
+  display: flex;
+  font-weight: 600;
+  gap: 2rem;
+  padding: 4px;
+  place-content: baseline center;
+  position: fixed;
+  width: 100%;
+  height: 2rem;
+}
+
+.anchor-div {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
