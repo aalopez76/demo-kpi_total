@@ -1,28 +1,11 @@
 """Contains custom components and charts used inside the dashboard."""
 
-from typing import List, Literal, Optional
+from typing import List, Optional
 
 import pandas as pd
 import plotly.graph_objects as go
-import vizro.models as vm
 import vizro.plotly.express as px
-from dash import html
 from vizro.models.types import capture
-
-
-# CUSTOM COMPONENTS -------------------------------------------------------------
-class FlexContainer(vm.Container):
-    """Custom flex `Container`."""
-
-    type: Literal["flex_container"] = "flex_container"
-    title: str = None  # Title exists in vm.Container but we don't want to use it here.
-    classname: str = "d-flex"
-
-    def build(self):
-        """Returns a flex container."""
-        return html.Div(
-            id=self.id, children=[component.build() for component in self.components], className=self.classname
-        )
 
 
 # CUSTOM CHARTS ----------------------------------------------------------------

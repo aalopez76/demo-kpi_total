@@ -4,7 +4,7 @@ from dash import html, get_asset_url
 import dash_bootstrap_components as dbc
 import pandas as pd
 import vizro.models as vm
-from utils._charts import COLUMN_DEFS, FlexContainer, area, bar, choropleth, pie
+from utils._charts import COLUMN_DEFS, area, bar, choropleth, pie
 from utils._helper import clean_data_and_add_columns, create_data_for_kpi_cards
 from vizro import Vizro
 from vizro.actions import filter_interaction
@@ -15,11 +15,11 @@ from vizro.tables import dash_ag_grid
 df_complaints = pd.read_csv("https://query.data.world/s/glbdstahsuw3hjgunz3zssggk7dsfu?dws=00000")
 df_complaints = clean_data_and_add_columns(df_complaints)
 df_kpi_cards = create_data_for_kpi_cards(df_complaints)
-vm.Page.add_type("components", FlexContainer)
 
 
 # SUB-SECTIONS ------------------------------------------------------------------------------------
-kpi_banner = FlexContainer(
+kpi_banner = vm.Container(
+    layout=vm.Flex(direction="row"),
     components=[
         vm.Figure(
             id="kpi-reverse-coloring",
@@ -78,7 +78,6 @@ kpi_banner = FlexContainer(
             )
         ),
     ],
-    classname="kpi-banner",
 )
 
 bar_charts_tabbed = vm.Tabs(
