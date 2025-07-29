@@ -18,23 +18,18 @@ click==8.1.7
     # via
     #   black
     #   flask
-dash==2.17.1
+dash==3.1.1
     # via
     #   dash-ag-grid
     #   dash-bootstrap-components
+    #   dash-mantine-components
     #   vizro
-dash-ag-grid==31.2.0
+dash-ag-grid==32.3.0
     # via vizro
-dash-bootstrap-components==1.6.0
+dash-bootstrap-components==2.0.3
     # via vizro
-dash-core-components==2.0.0
-    # via dash
-dash-html-components==2.0.0
-    # via dash
-dash-mantine-components==0.12.1
+dash-mantine-components==2.1.0
     # via vizro
-dash-table==5.0.0
-    # via dash
 flask==3.0.3
     # via
     #   dash
@@ -46,9 +41,7 @@ gunicorn==23.0.0
 idna==3.8
     # via requests
 importlib-metadata==8.4.0
-    # via
-    #   dash
-    #   flask
+    # via dash
 itsdangerous==2.2.0
     # via flask
 jinja2==3.1.4
@@ -61,13 +54,16 @@ mypy-extensions==1.0.0
     # via black
 nest-asyncio==1.6.0
     # via dash
-numpy==2.0.2
-    # via pandas
+numpy==2.3.2
+    # via
+    #   -r requirements.in
+    #   pandas
 packaging==24.1
     # via
     #   black
     #   gunicorn
     #   plotly
+    #   vizro
 pandas==2.2.2
     # via vizro
 pathspec==0.12.1
@@ -100,13 +96,8 @@ six==1.16.0
     #   retrying
 tenacity==9.0.0
     # via plotly
-tomli==2.1.0
-    # via
-    #   autoflake
-    #   black
 typing-extensions==4.12.2
     # via
-    #   black
     #   dash
     #   pydantic
     #   pydantic-core
@@ -114,7 +105,7 @@ tzdata==2024.1
     # via pandas
 urllib3==2.2.2
     # via requests
-vizro==0.1.28
+vizro==0.1.44
     # via -r requirements.in
 werkzeug==3.0.4
     # via

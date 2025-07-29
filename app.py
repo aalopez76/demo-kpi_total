@@ -137,7 +137,7 @@ bar_charts_tabbed = vm.Tabs(
 # PAGES --------------------------------------------------------------------------------------
 page_exec = vm.Page(
     title="Executive View",
-    layout=vm.Layout(
+    layout=vm.Grid(
         grid=[
             [0, 0],
             [0, 0],
@@ -166,7 +166,7 @@ page_exec = vm.Page(
 
 page_region = vm.Page(
     title="Regional View",
-    layout=vm.Layout(grid=[[0, 1]]),
+    layout=vm.Grid(grid=[[0, 1]]),
     components=[
         vm.Graph(
             figure=choropleth(
